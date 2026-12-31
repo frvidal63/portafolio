@@ -56,3 +56,17 @@ tema.addEventListener('change', () => {
   aplicarTema(tema.checked);
   localStorage.setItem('tema', tema.checked ? 'oscuro' : 'claro');
 });
+
+// Menú hamburguesa
+const menu = document.querySelector('nav');
+const hamburguesa = document.querySelector('.hamburguesa');
+
+function abrirMenu(abrir) {
+  menu.classList.toggle('abierto', abrir);
+  hamburguesa.setAttribute('aria-expanded', abrir);
+}
+
+hamburguesa.addEventListener('click', () => abrirMenu(!menu.classList.contains('abierto')));
+
+// Se cierra al elegir una sección
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => abrirMenu(false)));
