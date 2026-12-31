@@ -378,6 +378,9 @@ dialog button{
   }
 }
 /* Menu hamburguesa */
+.hamburguesa{
+  display:none;
+}
 @media (max-width:40rem){
   nav{ flex-wrap:wrap; align-items:center; gap:.8rem; }
   .hamburguesa{
@@ -392,7 +395,4 @@ dialog button{
   nav a{ display:none; order:1; width:100%; }
   nav a:first-child{ margin:0; }
   nav.abierto a{ display:block; }
-}
-.hamburguesa{
-  display:none;
 }
