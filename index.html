@@ -13,21 +13,24 @@
 <nav>
   <a href="#inicio">Inicio</a>
   <a href="#experiencia">Experiencia</a>
-  <a href="#habilidades">Habilidades</a>
   <a href="#formacion">Formación</a>
   <a href="#proyectos">Proyectos</a>
+  <a href="#habilidades">Habilidades</a>
   <label class="switch">
     <span>Modo oscuro</span>
     <input type="checkbox" id="tema" role="switch" checked>
   </label>
+  <button class="hamburguesa" aria-label="Menú" aria-expanded="false">☰</button>
 </nav>
 
 <main>
 <!-- ===== PRESENTACIÓN Y CONTACTO ===== -->
 <header id="inicio">
+  <!-- FOTO DE PERFIL
   <div class="galeria retrato">
     <button><img src="assets/images/foto-perfil.jpg" alt="Foto Perfil"></button>
   </div>
+  -->
   <div>
     <h1>Franco Vidal Z</h1>
     <p class="titulo">Ingeniero Civil Industrial · Programador · Desarrollador</p>
@@ -36,7 +39,7 @@
       <a href="mailto:frvidaling@gmail.com">✉ frvidaling@gmail.com</a>
       <a href="https://linkedin.com/in/frvidaling" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/frvidal63" target="_blank" rel="noopener">GitHub</a>
-      <a target="_blank" rel="noopener">☏ +56 9 6146 6691</a>
+      <a href="tel:+56961466791">☏ +56 9 6146 6691</a>
     </p>
   </div>
 </header>
@@ -107,77 +110,6 @@
       </ul>
     </div>
   </article>
-</section>
-
-<!-- ===== HABILIDADES (agrega un <li> por tecnología) ===== -->
-<section id="habilidades">
-  <h2>Habilidades y tecnologías</h2>
-  
-  <div class="grupos">
-    <div><h3>Desarrollo de software</h3>
-      <ul class="tags">
-        <li>C</li>
-        <li>TypeScript</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Flask</li>
-        <li>Git / GitHub</li>
-        <li>Render</li>
-        <li>Netlify</li>
-        <li>Fundamentos de MVC</li>
-      </ul>
-    </div>
-    <div><h3>Análisis de datos</h3>
-      <ul class="tags">
-        <li>Excel</li>
-        <li>Power BI</li>
-        <li>SQL</li>
-        <li>Bases de datos relacionales</li>
-        <li>Pronósticos de negocios</li>
-        <li>Machine Learning</li>
-        <li>ARIMA</li>
-        <li>Correlogramas</li>
-      </ul>
-    </div>
-    <div><h3>Ingeniería y gestión</h3>
-      <ul class="tags">
-        <li>Análisis de procesos</li>
-        <li>Mejora continua</li>
-        <li>Auditorías</li>
-        <li>Lean Six Sigma</li>
-        <li>Seguimiento de KPI</li>
-        <li>Coordinación con clientes</li>
-        <li>SAP</li>
-        <li>ISO 9001</li>
-      </ul>
-    </div>
-    <div><h3>Automatización</h3>
-      <ul class="tags">
-        <li>Playwright</li>
-        <li>Google Apps Script</li>
-        <li>Google Sheets</li>
-        <li>Visual Basic</li>
-        <li>Consumo de APIs</li>
-        <li>Integración de procesos</li>
-      </ul>
-    </div>
-    <div><h3>IA</h3>
-      <ul class="tags">
-        <li>Claude</li>
-        <li>ChatGPT</li>
-        <li>Copilot</li>
-        <li>Gemini</li>
-      </ul>
-    </div>
-    <div><h3>Idiomas</h3>
-      <ul class="tags">
-        <li>Español</li>
-        <li>Inglés avanzado (C1 certificado)</li>
-      </ul>
-    </div>
-  </div>
 </section>
 
 <!-- ===== FORMACIÓN Y CERTIFICACIONES ===== -->
@@ -351,6 +283,77 @@
       <a class="boton" href="https://scratch.mit.edu/projects/1328614162" target="_blank" rel="noopener">Jugar Little Hungry Fairy</a>
     </div>
   </article>
+</section>
+  
+<!-- ===== HABILIDADES (agrega un <li> por tecnología) ===== -->
+<section id="habilidades">
+  <h2>Habilidades y tecnologías</h2>
+  
+  <div class="grupos">
+    <div><h3>Desarrollo de software</h3>
+      <ul class="tags">
+        <li>C</li>
+        <li>TypeScript</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Flask</li>
+        <li>Git / GitHub</li>
+        <li>Render</li>
+        <li>Netlify</li>
+        <li>Fundamentos de MVC</li>
+      </ul>
+    </div>
+    <div><h3>Análisis de datos</h3>
+      <ul class="tags">
+        <li>Excel</li>
+        <li>Power BI</li>
+        <li>SQL</li>
+        <li>Bases de datos relacionales</li>
+        <li>Pronósticos de negocios</li>
+        <li>Machine Learning</li>
+        <li>ARIMA</li>
+        <li>Correlogramas</li>
+      </ul>
+    </div>
+    <div><h3>Ingeniería y gestión</h3>
+      <ul class="tags">
+        <li>Análisis de procesos</li>
+        <li>Mejora continua</li>
+        <li>Auditorías</li>
+        <li>Lean Six Sigma</li>
+        <li>Seguimiento de KPI</li>
+        <li>Coordinación con clientes</li>
+        <li>SAP</li>
+        <li>ISO 9001</li>
+      </ul>
+    </div>
+    <div><h3>Automatización</h3>
+      <ul class="tags">
+        <li>Playwright</li>
+        <li>Google Apps Script</li>
+        <li>Google Sheets</li>
+        <li>Visual Basic</li>
+        <li>Consumo de APIs</li>
+        <li>Integración de procesos</li>
+      </ul>
+    </div>
+    <div><h3>IA</h3>
+      <ul class="tags">
+        <li>Claude</li>
+        <li>ChatGPT</li>
+        <li>Copilot</li>
+        <li>Gemini</li>
+      </ul>
+    </div>
+    <div><h3>Idiomas</h3>
+      <ul class="tags">
+        <li>Español</li>
+        <li>Inglés avanzado (C1 certificado)</li>
+      </ul>
+    </div>
+  </div>
 </section>
 </main>
 
