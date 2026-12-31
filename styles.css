@@ -377,3 +377,22 @@ dialog button{
     transform: scale(1);
   }
 }
+/* Menu hamburguesa */
+@media (max-width:40rem){
+  nav{ flex-wrap:wrap; align-items:center; gap:.8rem; }
+  .hamburguesa{
+    display:block;
+    order:-1;               /* lo muestra a la izquierda */
+    background:none;
+    border:0;
+    color:var(--texto);
+    font-size:1.5rem;
+    cursor:pointer;
+  }
+  nav a{ display:none; order:1; width:100%; }
+  nav a:first-child{ margin:0; }
+  nav.abierto a{ display:block; }
+}
+.hamburguesa{
+  display:none;
+}
